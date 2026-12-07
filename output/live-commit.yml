@@ -1,0 +1,25 @@
+name: live-commit
+on:
+  schedule: [{cron: "0 * * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Oppdater README
+        run: |
+          R=$(gh api "users/GaredJr/repos?sort=pushed&per_page=5" --jq '[.[]|select(.name!="GaredJr")][0].full_name')
+          MSG=$(gh api "repos/$R/commits?per_page=1" --jq '.[0].commit.message|split("\n")[0]')
+          D=$(gh api "repos/$R/commits?per_page=1" --jq '.[0].commit.author.date')
+          R="$R" MSG="$MSG" D="$D" python3 - <<'PY'
+          import os,re
+          s=open("README.md").read()
+          new=f"<!--COMMIT-->`$ git log -1` → «{os.environ['MSG']}» i **{os.environ['R']}** ({os.environ['D'][:10]})<!--/COMMIT-->"
+          open("README.md","w").write(re.sub(r"<!--COMMIT-->.*?<!--/COMMIT-->",lambda m:new,s,flags=re.S))
+          PY
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git diff --quiet || (git commit -am "live commit" && git push)
