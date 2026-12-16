@@ -93,7 +93,7 @@ Du står i et mørkt repo. Foran deg: en merge-konflikt. Hva gjør du?
 
 ## `$ echo $KONTAKT`
 
-<a href="https://discord.com/users/garedjr"><img src="https://img.shields.io/badge/discord-garedjr-0a0a0a?style=for-the-badge&logo=discord&logoColor=00ff9c" alt="Discord" /></a>
+<a href="https://discord.com/users/gardjr"><img src="https://img.shields.io/badge/discord-gardjr-0a0a0a?style=for-the-badge&logo=discord&logoColor=00ff9c" alt="Discord" /></a>
 
 <!--COMMIT-->`$ git log -1` → (oppdateres automatisk)<!--/COMMIT-->
 
