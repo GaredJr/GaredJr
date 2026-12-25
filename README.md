@@ -57,7 +57,7 @@
 
 **[hoyem.dev](https://hoyem.dev)** · **Discord: [`gardjr`](https://discord.com/users/gardjr)** · **[contact@hoyem.dev](mailto:contact@hoyem.dev)** · **[GitHub](https://github.com/GaredJr)**
 
-<!--LATEST_PUSH--><sub>Latest public push: <a href="https://github.com/GaredJr/web-design-book">GaredJr/web-design-book</a> — &ldquo;feat(v7.5): curated color worlds, whisper type voices, Quiet Void blu...&rdquo; (2026-12-25)</sub><!--/LATEST_PUSH-->
+<!--LATEST_PUSH--><sub>Latest public push: <a href="https://github.com/GaredJr/web-design-book">GaredJr/web-design-book</a> — &ldquo;release(planck): Planck 1.0 Hadron&rdquo; (2026-12-25)</sub><!--/LATEST_PUSH-->
 
 <br>
 
