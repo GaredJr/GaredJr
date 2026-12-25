@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="920" height="148" role="img" aria-label="Side quests: Blobdle, Vortex and Zero, gESP Zero, Procedural Lab">
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace; }
+  </style>
+  
+    <polygon points="4.5,0.5 213.5,0.5 213.5,4.5 217.5,4.5 217.5,143.5 213.5,143.5 213.5,147.5 4.5,147.5 4.5,143.5 0.5,143.5 0.5,4.5 4.5,4.5" fill="#f3f8fd" stroke="#cde0f0" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="0.5" y="0.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="213.5" y="0.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="0.5" y="143.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="213.5" y="143.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <text x="14" y="20" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.1" fill="#00a8e8">BLOBDLE.COM</text>
+    
+          <path d="M132.49 54 C131.63 55.71 129.18 57.25 127.69 58.51 C126.2 59.77 124.43 60.3 123.55 61.56 C122.67 62.82 122.9 64.3 122.42 66.08 C121.94 67.85 121.83 70.59 120.68 72.2 C119.52 73.81 117.41 75.34 115.47 75.72 C113.52 76.09 110.93 75.17 109 74.43 C107.07 73.69 105.46 72.19 103.86 71.28 C102.26 70.37 100.83 69.78 99.4 68.96 C97.97 68.14 96.34 67.47 95.26 66.36 C94.19 65.26 93.52 63.71 92.94 62.34 C92.36 60.98 92.47 59.54 91.78 58.15 C91.09 56.76 89.96 55.66 88.8 54 C87.64 52.34 85.43 50.24 84.8 48.16 C84.18 46.09 83.95 43.22 85.04 41.55 C86.14 39.88 89.02 38.61 91.4 38.16 C93.77 37.71 97.06 38.61 99.29 38.86 C101.51 39.11 103.11 39.78 104.73 39.66 C106.35 39.54 107.44 38.62 109 38.15 C110.56 37.68 112.41 36.85 114.11 36.85 C115.8 36.85 117.58 37.49 119.17 38.15 C120.76 38.81 122.06 39.89 123.64 40.83 C125.22 41.77 127.11 42.56 128.64 43.79 C130.18 45.03 132.22 46.55 132.86 48.25 C133.5 49.95 133.35 52.29 132.49 54 Z" fill="#00a8e8" fill-opacity="0.24" stroke="#00a8e8" stroke-width="1.8"/>
+          <rect x="100" y="48" width="5" height="5" fill="#0a1929" shape-rendering="crispEdges"/>
+          <rect x="113" y="48" width="5" height="5" fill="#0a1929" shape-rendering="crispEdges"/>
+          <rect x="105" y="58" width="8" height="2" fill="#0a1929" shape-rendering="crispEdges"/>
+    <line x1="14" y1="92" x2="204" y2="92" stroke="#cde0f0" stroke-width="1"/>
+    <text x="14" y="114" class="sans" font-size="14" font-weight="700" fill="#0a1929">BLOBDLE</text>
+    <text x="14" y="132" class="sans" font-size="11.5" fill="#3e5770">Daily luck game</text>
+    <polygon points="238.5,0.5 447.5,0.5 447.5,4.5 451.5,4.5 451.5,143.5 447.5,143.5 447.5,147.5 238.5,147.5 238.5,143.5 234.5,143.5 234.5,4.5 238.5,4.5" fill="#f3f8fd" stroke="#cde0f0" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="234.5" y="0.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="447.5" y="0.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="234.5" y="143.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="447.5" y="143.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <text x="248" y="20" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.1" fill="#0076c6">RUST · TS</text>
+    
+        <rect x="305" y="30" width="76" height="46" fill="#ffffff" stroke="#8cb4d6" stroke-width="1" shape-rendering="crispEdges"/>
+        <text x="343" y="59" text-anchor="middle" class="mono" font-size="16" font-weight="700"><tspan fill="#0076c6">{</tspan><tspan fill="#00a8e8"> &gt;_ </tspan><tspan fill="#0076c6">}</tspan></text>
+    <line x1="248" y1="92" x2="438" y2="92" stroke="#cde0f0" stroke-width="1"/>
+    <text x="248" y="114" class="sans" font-size="14" font-weight="700" fill="#0a1929">VORTEX + ZERO</text>
+    <text x="248" y="132" class="sans" font-size="11.5" fill="#3e5770">Custom lang &amp; IDE</text>
+    <polygon points="472.5,0.5 681.5,0.5 681.5,4.5 685.5,4.5 685.5,143.5 681.5,143.5 681.5,147.5 472.5,147.5 472.5,143.5 468.5,143.5 468.5,4.5 472.5,4.5" fill="#f3f8fd" stroke="#cde0f0" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="468.5" y="0.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="681.5" y="0.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="468.5" y="143.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <rect x="681.5" y="143.5" width="4" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+    <text x="482" y="20" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.1" fill="#00a8e8">ESP32 · OLED</text>
+    
+        <rect x="543" y="32" width="62" height="40" fill="#e4f0fa" stroke="#8cb4d6" stroke-width="1.2" shape-rendering="crispEdges"/>
+        <rect x="549" y="38" width="50" height="28" fill="#0a1624" shape-rendering="crispEdges"/>
+        <rect x="554" y="45" width="40" height="4" fill="#1b314a" shape-rendering="crispEdges"/>
+        <rect x="554" y="45" width="26" height="4" fill="#00a8e8" shape-rendering="crispEdges"/>
+        <rect x="554" y="54" width="40" height="4" fill="#1b314a" shape-rendering="crispEdges"/>
+        <rect x="554" y="54" width="32" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+        <rect x="605" y="46" width="6" height="12" fill="#0076c6" shape-rendering="crispEdges"/>
+    <line x1="482" y1="92" x2="672" y2="92" stroke="#cde0f0" stroke-width="1"/>
+    <text x="482" y="114" class="sans" font-size="14" font-weight="700" fill="#0a1929">gESP ZERO</text>
+    <text x="482" y="132" class="sans" font-size="11.5" fill="#3e5770">USB-C pocket display</text>
+    <polygon points="706.5,0.5 915.5,0.5 915.5,4.5 919.5,4.5 919.5,143.5 915.5,143.5 915.5,147.5 706.5,147.5 706.5,143.5 702.5,143.5 702.5,4.5 706.5,4.5" fill="#f3f8fd" stroke="#cde0f0" stroke-width="1" shape-rendering="crispEdges"/>
+    <rect x="702.5" y="0.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="915.5" y="0.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="702.5" y="143.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <rect x="915.5" y="143.5" width="4" height="4" fill="#0076c6" shape-rendering="crispEdges"/>
+    <text x="716" y="20" class="mono" font-size="8.5" font-weight="600" letter-spacing="1.1" fill="#0076c6">PERLIN · KEYS</text>
+    <rect x="772" y="60" width="7" height="14" fill="#0076c6" shape-rendering="crispEdges"/><rect x="782" y="50" width="7" height="24" fill="#00a8e8" shape-rendering="crispEdges"/><rect x="792" y="40" width="7" height="34" fill="#0076c6" shape-rendering="crispEdges"/><rect x="802" y="52" width="7" height="22" fill="#00a8e8" shape-rendering="crispEdges"/><rect x="812" y="36" width="7" height="38" fill="#0076c6" shape-rendering="crispEdges"/><rect x="822" y="46" width="7" height="28" fill="#00a8e8" shape-rendering="crispEdges"/><rect x="832" y="56" width="7" height="18" fill="#0076c6" shape-rendering="crispEdges"/><rect x="842" y="62" width="7" height="12" fill="#00a8e8" shape-rendering="crispEdges"/><line x1="769" y1="74" x2="853" y2="74" stroke="#8cb4d6" stroke-width="1" shape-rendering="crispEdges"/>
+    <line x1="716" y1="92" x2="906" y2="92" stroke="#cde0f0" stroke-width="1"/>
+    <text x="716" y="114" class="sans" font-size="14" font-weight="700" fill="#0a1929">PROCEDURAL LAB</text>
+    <text x="716" y="132" class="sans" font-size="11.5" fill="#3e5770">Math &amp; web toys</text>
+</svg>

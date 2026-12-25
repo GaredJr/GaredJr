@@ -1,0 +1,67 @@
+name: latest-push
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update latest public push in README
+        run: |
+          REPO=$(gh api "users/GaredJr/repos?type=owner&sort=pushed&per_page=10" \
+            --jq '[.[] | select(.private == false and .fork == false and .name != "GaredJr")][0].full_name')
+          if [ -z "$REPO" ] || [ "$REPO" = "null" ]; then
+            echo "No matching public repository found."
+            exit 0
+          fi
+          MSG=$(gh api "repos/$REPO/commits?per_page=1" --jq '.[0].commit.message | split("\n")[0]')
+          DATE=$(gh api "repos/$REPO/commits?per_page=1" --jq '.[0].commit.author.date')
+          REPO="$REPO" MSG="$MSG" DATE="$DATE" python3 - <<'PY'
+          import html, os, re
+
+          repo = os.environ["REPO"]
+          msg = os.environ["MSG"].strip()
+          if len(msg) > 72:
+              msg = msg[:69].rstrip() + "..."
+          date = os.environ["DATE"][:10]
+
+          safe_repo = html.escape(repo, quote=True)
+          safe_msg = html.escape(msg, quote=True)
+          safe_date = html.escape(date, quote=True)
+
+          block = (
+              f'<!--LATEST_PUSH--><sub>Latest public push: '
+              f'<a href="https://github.com/{safe_repo}">{safe_repo}</a> — '
+              f'&ldquo;{safe_msg}&rdquo; ({safe_date})</sub><!--/LATEST_PUSH-->'
+          )
+
+          with open("README.md", "r", encoding="utf-8") as f:
+              content = f.read()
+
+          updated = re.sub(
+              r"<!--LATEST_PUSH-->.*?<!--/LATEST_PUSH-->",
+              lambda _: block,
+              content,
+              flags=re.S,
+          )
+
+          if updated != content:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(updated)
+          PY
+
+      - name: Commit update if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git diff --quiet || (git add README.md && git commit -m "chore: update latest public push" && git push)
